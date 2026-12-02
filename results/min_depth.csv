@@ -1,0 +1,6 @@
+scenario,wr_ns,rd_ns,pattern,min_depth
+"wr fast, rd slow, bursty",10,25,burst,8
+"equal clocks, bursty",10,10,burst,6
+"wr slow, rd fast, steady",25,10,steady,5
+"equal clocks, steady",10,10,steady,6
+"wr fast, rd slow, steady",10,25,steady,none

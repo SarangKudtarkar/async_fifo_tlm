@@ -1,0 +1,1 @@
+METRICS depth=8 wr_period_ns=10.000 rd_period_ns=25.000 words=2000 total_time_ns=79975.0 throughput_mwps=25.0078 max_occ=8 wr_stalls=0 rd_stalls=1199 errors=0 timeout=0
